@@ -1,15 +1,15 @@
 ---
 title: "Dezember 2026, Stelltermin in 72127 Kusterdingen"
-excerpt: "Erleben Sie die Hausmontage hautnah – Stelltermin am Montag, den 07.12.2026 in 72127 Kusterdingen."
+excerpt: "Erleben Sie die Hausmontage hautnah – Stelltermin ab Montag, den 07.12.2026 in 72127 Kusterdingen."
 publishedAt: 2026-12-07T10:00:00.000Z
 hero:
-  path: "/images/news/august-2026-stelltermin-wilhelmsdorf-pfrungen/cover.webp"
-  alt: "Richtfest – Stelltermin BoHolz-Haus"
-  width: 682
-  height: 628
+  path: "/images/models/doppelhaus/25-138-210/gallery/doppelhaus-25-138-210-gallery-dhh-2-1.webp"
+  alt: "Bestseller Doppelhaus von BoHolz-Haus"
+  width: 2400
+  height: 1350
 ---
 
-Am Montag, den 07.12.2026 findet der Stelltermin (Hausaufbau) in 72127 Kusterdingen statt. Erleben Sie die Hausmontage hautnah und überzeugen Sie sich selbst von der Qualität eines BoHolz-Hauses.
+Ab Montag, den 07.12.2026 findet der Stelltermin (Hausaufbau) in 72127 Kusterdingen statt. Erleben Sie die Hausmontage hautnah und überzeugen Sie sich selbst von der Qualität eines BoHolz-Hauses.
 
 Bei Interesse wenden Sie sich bitte an Herrn Michael Dittrich:
 

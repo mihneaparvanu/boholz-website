@@ -1,15 +1,15 @@
 ---
 title: "November 2026, Stelltermin in 71672 Marbach am Neckar"
-excerpt: "Erleben Sie die Hausmontage hautnah – Stelltermin am Montag, den 23.11.2026 in 71672 Marbach am Neckar."
+excerpt: "Erleben Sie die Hausmontage hautnah – Stelltermin ab Montag, den 23.11.2026 in 71672 Marbach am Neckar."
 publishedAt: 2026-11-23T10:00:00.000Z
 hero:
-  path: "/images/news/august-2026-stelltermin-wilhelmsdorf-pfrungen/cover.webp"
-  alt: "Richtfest – Stelltermin BoHolz-Haus"
-  width: 682
-  height: 628
+  path: "/images/models/doppelhaus/38-238-125/gallery/doppelhaus-38-238-125-gallery-exterior-2026.webp"
+  alt: "Doppelhaus von BoHolz-Haus"
+  width: 2560
+  height: 1810
 ---
 
-Am Montag, den 23.11.2026 findet der Stelltermin (Hausaufbau) in 71672 Marbach am Neckar statt. Erleben Sie die Hausmontage hautnah und überzeugen Sie sich selbst von der Qualität eines BoHolz-Hauses.
+Ab Montag, den 23.11.2026 findet der Stelltermin (Hausaufbau) in 71672 Marbach am Neckar statt. Erleben Sie die Hausmontage hautnah und überzeugen Sie sich selbst von der Qualität eines BoHolz-Hauses.
 
 Bei Interesse wenden Sie sich bitte an Herrn Michael Dittrich:
 

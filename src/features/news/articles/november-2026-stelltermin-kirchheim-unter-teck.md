@@ -1,15 +1,15 @@
 ---
 title: "November 2026, Stelltermin in 73230 Kirchheim unter Teck"
-excerpt: "Erleben Sie die Hausmontage hautnah – Stelltermin am Montag, den 30.11.2026 in 73230 Kirchheim unter Teck."
+excerpt: "Erleben Sie die Hausmontage hautnah – Stelltermin ab Montag, den 30.11.2026 in 73230 Kirchheim unter Teck."
 publishedAt: 2026-11-30T10:00:00.000Z
 hero:
-  path: "/images/news/august-2026-stelltermin-wilhelmsdorf-pfrungen/cover.webp"
-  alt: "Richtfest – Stelltermin BoHolz-Haus"
-  width: 682
-  height: 628
+  path: "/images/models/stadtvilla/22-140-000/gallery/stadtvilla-22-140-000-gallery-sv-01.webp"
+  alt: "Stadtvilla von BoHolz-Haus"
+  width: 2400
+  height: 1350
 ---
 
-Am Montag, den 30.11.2026 findet der Stelltermin (Hausaufbau) in 73230 Kirchheim unter Teck statt. Erleben Sie die Hausmontage hautnah und überzeugen Sie sich selbst von der Qualität eines BoHolz-Hauses.
+Ab Montag, den 30.11.2026 findet der Stelltermin (Hausaufbau) in 73230 Kirchheim unter Teck statt. Erleben Sie die Hausmontage hautnah und überzeugen Sie sich selbst von der Qualität eines BoHolz-Hauses.
 
 Bei Interesse wenden Sie sich bitte an Herrn Michael Dittrich:
 
