@@ -3,10 +3,10 @@ title: "November 2026, Stelltermin in 72555 Metzingen"
 excerpt: "Erleben Sie die Hausmontage hautnah – Stelltermin ab Montag, den 23.11.2026 in 72555 Metzingen."
 publishedAt: 2026-11-23T10:00:00.000Z
 hero:
-  path: "/images/news/august-2026-stelltermin-wilhelmsdorf-pfrungen/cover.webp"
-  alt: "Richtfest – Stelltermin BoHolz-Haus"
-  width: 682
-  height: 628
+  path: "/images/models/bestseller-fellbach-148/hausbild.webp"
+  alt: "Bestseller von BoHolz-Haus"
+  width: 2400
+  height: 1350
 ---
 
 Ab Montag, den 23.11.2026 findet der Stelltermin (Hausaufbau) in 72555 Metzingen statt. Erleben Sie die Hausmontage hautnah und überzeugen Sie sich selbst von der Qualität eines BoHolz-Hauses.
