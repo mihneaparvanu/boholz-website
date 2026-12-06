@@ -9,7 +9,7 @@
  * Rendered through `JsonLd.astro`. Anything absent is omitted rather than
  * sent as null — an incomplete object is fine, a wrong one is not.
  */
-import type { HouseModel } from "@/domain/house-models/houseModels.types";
+import type { HouseModel } from "@/core/domain/house-models/houseModels.types";
 import { itemPath } from "@/core/routing";
 
 const SITE = "https://boholz-haus.de";

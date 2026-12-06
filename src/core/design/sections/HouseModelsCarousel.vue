@@ -18,9 +18,9 @@ import { ChevronLeft, ChevronRight } from "lucide-vue-next";
 import HouseModelCard from "./HouseModelCard.vue";
 import type { HouseModelCardProps } from "./HouseModelCard.vue";
 import CategoryThumbnail from "@/features/category-slider/components/CategoryThumbnail.vue";
-import type { ModelCategory } from "@/domain/categories/categories.types";
-import { isInCategory } from "@/domain/categories/categories.lookup";
-import { isBestsellerCategory, getBestsellerModels } from "@/domain/categories/bestseller";
+import type { ModelCategory } from "@/core/domain/categories/categories.types";
+import { isInCategory } from "@/core/domain/categories/categories.lookup";
+import { isBestsellerCategory, getBestsellerModels } from "@/core/domain/categories/bestseller";
 
 const props = defineProps<{
   models: HouseModelCardProps[];

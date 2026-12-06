@@ -1,6 +1,6 @@
 ---
 import Layout from "@/features/shell/SiteShell.astro";
-import { locations } from "@/domain/locations/locations";
+import { locations } from "@/core/domain/locations/locations";
 
 import PageHero from "@/core/design/sections/PageHero.astro";
 import EyebrowHeadingLede from "@/core/design/primitives/EyebrowHeadingLede.astro";
@@ -8,8 +8,8 @@ import CTASection from "@/core/design/sections/CTASection.astro";
 import Button from "@/core/design/primitives/Button.vue";
 import { pagePath } from "@/core/routing";
 import { ArrowLeft, MapPin, Phone, Mail } from "lucide-vue-next";
-import type { Place } from "@/domain/locations/locations.types";
-import { agents as agentRecords } from "@/domain/agents/agents";
+import type { Place } from "@/core/domain/locations/locations.types";
+import { agents as agentRecords } from "@/core/domain/agents/agents";
 import { getMediaURL } from "@/core/media/media";
 import Image from "@/core/design/primitives/Image.vue";
 

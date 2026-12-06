@@ -1,6 +1,6 @@
 import type { APIRoute } from "astro";
-import { houseModels as models } from "@/domain/house-models/houseModels";
-import { locations } from "@/domain/locations/locations";
+import { houseModels as models } from "@/core/domain/house-models/houseModels";
+import { locations } from "@/core/domain/locations/locations";
 import { getCollection } from "astro:content";
 import { itemPath, pagePath } from "@/core/routing";
 import { landingCategories } from "@/features/landing/landing.registry";

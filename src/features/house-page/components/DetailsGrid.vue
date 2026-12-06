@@ -33,9 +33,9 @@ import {
   Coins,
   Scan,
 } from "lucide-vue-next";
-import type { HouseModel } from "@/domain/house-models/houseModels.types";
-import { categoryOf } from "@/domain/categories/categories.lookup";
-import { isBestsellerCategory } from "@/domain/categories/bestseller";
+import type { HouseModel } from "@/core/domain/house-models/houseModels.types";
+import { categoryOf } from "@/core/domain/categories/categories.lookup";
+import { isBestsellerCategory } from "@/core/domain/categories/bestseller";
 import {
   formatBoolean,
   formatCentimeters,

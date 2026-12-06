@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import type { ModelCategory } from "@/domain/categories/categories.types";
-import type { Place } from "@/domain/locations/locations.types";
+import type { ModelCategory } from "@/core/domain/categories/categories.types";
+import type { Place } from "@/core/domain/locations/locations.types";
 
 import NavbarLogo from "./parts/NavbarLogo.vue";
 import NavbarLinks from "./parts/NavbarLinks.vue";

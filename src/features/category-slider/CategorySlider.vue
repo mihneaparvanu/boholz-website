@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import type { ModelCategory } from "@/domain/categories/categories.types";
+import type { ModelCategory } from "@/core/domain/categories/categories.types";
 
 import CategoryThumbnail from "./components/CategoryThumbnail.vue";
 import CategoryHero from "./components/CategoryHero.vue";

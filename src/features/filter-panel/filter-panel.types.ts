@@ -1,4 +1,4 @@
-import type { HouseModel } from "@/domain/house-models/houseModels.types";
+import type { HouseModel } from "@/core/domain/house-models/houseModels.types";
 
 // Sorting
 export type SortDirection = "asc" | "desc";

@@ -6,8 +6,8 @@
  * card components dumb (no formatting logic) and the pages thin (no
  * inline mappers).
  */
-import type { HouseModel } from "@/domain/house-models/houseModels.types";
-import { categoryOf } from "@/domain/categories/categories.lookup";
+import type { HouseModel } from "@/core/domain/house-models/houseModels.types";
+import { categoryOf } from "@/core/domain/categories/categories.lookup";
 import type {
   HouseModelCardProps,
   HouseModelSpec,

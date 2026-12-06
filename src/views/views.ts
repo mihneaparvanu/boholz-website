@@ -14,11 +14,11 @@ import Promise from "@/views/promise/Promise.astro";
 import Showhouse from "@/views/showhouse/Showhouse.astro";
 import YourHouse from "@/views/your-house/YourHouse.astro";
 
-import { houseModels } from "@/domain/house-models/houseModels";
+import { houseModels } from "@/core/domain/house-models/houseModels";
 import { landingPagesKeys } from "@/features/landing/landing.registry";
 import { getCollection } from "astro:content";
 const newsArticles = await getCollection("news");
-import { showhouses } from "@/domain/locations/locations";
+import { showhouses } from "@/core/domain/locations/locations";
 
 import { ITEM_ROUTES, itemPath, PAGE_ROUTES, pagePath } from "@/core/routing";
 import type { ItemKey, PageKey, RouteKey } from "@/core/routing";

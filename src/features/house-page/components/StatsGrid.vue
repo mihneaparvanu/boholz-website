@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Scan } from "lucide-vue-next";
 import type { DisplayItemConfig } from "./house-page.types";
-import type { HouseModel } from "@/domain/house-models/houseModels.types.ts";
+import type { HouseModel } from "@/core/domain/house-models/houseModels.types.ts";
 import StatCard from "./StatCard.vue";
 import { formatSquareMeters } from "@/core/format";
 

@@ -14,7 +14,7 @@
  */
 import { computed } from "vue";
 import { ArrowUpRight, Ruler, Home as HomeIcon, Zap } from "lucide-vue-next";
-import type { Category } from "@/domain/categories/categories.types";
+import type { Category } from "@/core/domain/categories/categories.types";
 
 export type HouseModelSpec = {
   /** e.g. "134 m²", "4 Zimmer", "KfW 40" — kept as a pre-formatted string so

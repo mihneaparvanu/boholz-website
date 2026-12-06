@@ -1,4 +1,4 @@
-import { type AttachedImage } from "../../core/media/image.types";
+import { type AttachedImage } from "../../media/image.types";
 
 export type Category =
   | "bestseller"

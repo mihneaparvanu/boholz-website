@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import type { HouseModel } from "@/domain/house-models/houseModels.types";
-import type { ModelCategory } from "@/domain/categories/categories.types";
-import { isInCategory } from "@/domain/categories/categories.lookup";
+import type { HouseModel } from "@/core/domain/house-models/houseModels.types";
+import type { ModelCategory } from "@/core/domain/categories/categories.types";
+import { isInCategory } from "@/core/domain/categories/categories.lookup";
 import { isLandingCategory } from "@/features/landing/landing.registry";
 import { ref, computed, onMounted, watch } from "vue";
 import ModelCard from "@/features/model-overview/components/ModelCard.vue";
@@ -23,7 +23,7 @@ import {
   isBestsellerCategory,
   getBestsellerModels,
   byBestsellerOrder,
-} from "@/domain/categories/bestseller";
+} from "@/core/domain/categories/bestseller";
 import { housesViews } from "./houses-page.content";
 
 const props = defineProps<{

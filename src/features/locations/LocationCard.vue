@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { X, Phone, Mail } from "lucide-vue-next";
-import type { Place } from "@/domain/locations/locations.types";
-import { agents } from "@/domain/agents/agents";
+import type { Place } from "@/core/domain/locations/locations.types";
+import { agents } from "@/core/domain/agents/agents";
 
 defineProps<{ location: Place }>();
 defineEmits<{ close: [] }>();

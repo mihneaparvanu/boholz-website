@@ -64,7 +64,7 @@ Astro pages (`src/pages/`) run on the server with `output: "server"` and the `@a
 
 ### Data layer
 
-Data lives in typed files, not a database. Entities (house models, categories, locations) are TypeScript files under `src/domain/<entity>/`, with their types beside them. News and legal documents are Markdown files loaded through content collections registered in `src/content.config.ts`. Domain files store only the media path.
+Data lives in typed files, not a database. Entities (house models, categories, locations) are TypeScript files under `src/core/domain/<entity>/`, with their types beside them. News and legal documents are Markdown files loaded through content collections registered in `src/content.config.ts`. Domain files store only the media path.
 
 ### Media / assets
 
@@ -118,7 +118,7 @@ Animation: `motion-v` (Vue port of Framer Motion) for transitions; native scroll
 - **Screenshots — NEVER add them to the project tree.** Verification screenshots (Playwright, browser captures, debug snapshots, "hero-*.png" comparison stacks, etc.) must be written to a system tempdir (`/tmp/boholz-screenshots/` or `mktemp -d`) and referenced by absolute path — never to the repo root, `dev/`, `docs/`, `.claude/`, or any other tracked location. The only PNG/JPG/WebP/GIF/AVIF files allowed in the tree are real site assets under `public/` and icon SVGs in `src/ui/icons/`. `.gitignore` blocks root-level images as a defensive backstop, but the rule is upstream: don't write them in the first place. Past incident: 13 root-level `hero-*.png` debug captures plus a legacy `.claude/screenshots/` dump had to be manually purged on 2026-05-28.
 - **Adding a new house model:** drop the source folder into `todo/houses-to-add/<Category>/<NAME>/` and invoke the `add-house-model` skill.
 - **Dev-only content lives in `/dev/`** (planning docs, sandbox routes). Never put experiments in `src/`. Never commit `/dev/` paths in a `main`-targeted push — `.githooks/pre-push` blocks it. Enable the hook once per clone: `git config core.hooksPath .githooks`.
-- **TypeScript:** no `any`. Entity types live next to their data in `src/domain/<entity>/`. View models derived via `Pick`/`Omit`/`Awaited<ReturnType<>>`, co-located in `features/<feature>/types.ts`. Name a type when its name communicates intent that the structure doesn't.
+- **TypeScript:** no `any`. Entity types live next to their data in `src/core/domain/<entity>/`. View models derived via `Pick`/`Omit`/`Awaited<ReturnType<>>`, co-located in `features/<feature>/types.ts`. Name a type when its name communicates intent that the structure doesn't.
 - **German umlauts in identifiers:** replace `ue/oe/ae/ss` in slugs and asset filenames.
 - **Image assets:** prefer WebP; minimum 1200px on shortest side; strip EXIF GPS but preserve ICC color profiles.
 - **SVGs:** logos and icons are implemented as components in `ui/icons/`, not raw `<img>` references.

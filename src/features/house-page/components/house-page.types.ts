@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-vue-next";
-import type { HouseModel } from "@/domain/house-models/houseModels.types";
+import type { HouseModel } from "@/core/domain/house-models/houseModels.types";
 
 export interface DisplayItem {
   label: string;

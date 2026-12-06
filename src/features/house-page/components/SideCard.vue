@@ -2,10 +2,10 @@
 import { computed } from "vue";
 import { House, Check } from "lucide-vue-next";
 import Button from "@/core/design/primitives/Button.vue";
-import type { HouseModel } from "@/domain/house-models/houseModels.types";
+import type { HouseModel } from "@/core/domain/house-models/houseModels.types";
 import { formatCurrency } from "@/core/format";
 import { pagePath } from "@/core/routing";
-import { categoryOf } from "@/domain/categories/categories.lookup";
+import { categoryOf } from "@/core/domain/categories/categories.lookup";
 
 const props = defineProps<{
   model: HouseModel;

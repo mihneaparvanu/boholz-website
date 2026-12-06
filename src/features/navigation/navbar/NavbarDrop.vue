@@ -2,11 +2,11 @@
 import { computed, ref } from "vue";
 import { Motion, AnimatePresence } from "motion-v";
 import { Star } from "lucide-vue-next";
-import type { ModelCategory } from "@/domain/categories/categories.types";
-import type { Place } from "@/domain/locations/locations.types";
+import type { ModelCategory } from "@/core/domain/categories/categories.types";
+import type { Place } from "@/core/domain/locations/locations.types";
 import { pagePath } from "@/core/routing";
-import { heroOf } from "@/domain/categories/categories";
-import { isBestsellerCategory } from "@/domain/categories/bestseller";
+import { heroOf } from "@/core/domain/categories/categories";
+import { isBestsellerCategory } from "@/core/domain/categories/bestseller";
 import { isLandingCategory } from "@/features/landing/landing.registry";
 import TitleLinks from "./TitleLinks.vue";
 import Image from "@/core/design/primitives/Image.vue";

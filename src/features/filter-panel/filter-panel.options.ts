@@ -14,7 +14,7 @@ import type {
   FilterOption,
   ThresholdFilter,
 } from "./filter-panel.types";
-import { categoryOf } from "@/domain/categories/categories.lookup";
+import { categoryOf } from "@/core/domain/categories/categories.lookup";
 
 // ─── Sorting ───────────────────────────────────────────────────────────────
 // Spec: Wohnfläche + Name only. Preis is bestseller-only and not a meaningful

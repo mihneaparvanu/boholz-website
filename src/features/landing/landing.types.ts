@@ -6,7 +6,7 @@ import type {
 } from "@/core/design/sections/TestimonialBand.astro";
 import type { FAQItem } from "@/core/design/primitives/FAQAccordion.vue";
 import type { TrustBadge } from "@/features/trust/trust-badges.content";
-import type { Category } from "@/domain/categories/categories.types";
+import type { Category } from "@/core/domain/categories/categories.types";
 
 export type { Benefit, AudienceItem, Testimonial, CredentialBadge, TrustBadge };
 export type { FAQItem };

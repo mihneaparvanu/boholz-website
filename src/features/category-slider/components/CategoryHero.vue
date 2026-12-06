@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 
-import type { ModelCategory } from "@/domain/categories/categories.types";
+import type { ModelCategory } from "@/core/domain/categories/categories.types";
 import Image from "@/core/design/primitives/Image.vue";
 
 const props = defineProps<{

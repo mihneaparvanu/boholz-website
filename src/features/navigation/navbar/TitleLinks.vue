@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Place } from "@/domain/locations/locations.types";
+import type { Place } from "@/core/domain/locations/locations.types";
 import { itemPath } from "@/core/routing";
 
 const { showhouses } = defineProps<{
