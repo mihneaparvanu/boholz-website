@@ -6,7 +6,7 @@ export const locations = [
     title: "Musterhaus Bad Vilbel",
     email: "musterhaus-bad-vilbel@boholz-haus.de",
     kind: "showhouse",
-    address: "Ludwig-Erhard-Straße, Platz 48, 61118 Bad Vilbel",
+    address: "Ludwig-Erhard-Straße, Platz 40, 61118 Bad Vilbel",
     postalCode: "61118",
     city: "Bad Vilbel",
     country: "Germany",
@@ -23,17 +23,9 @@ export const locations = [
       {
         isHero: true,
         path: "/images/showhouses/bad-vilbel/hero.webp",
-        alt: "Bad Vilbel showhouse hero",
-        width: 1500,
-        height: 946,
-        isAi: false,
-      },
-      {
-        isHero: false,
-        path: "/images/showhouses/bad-vilbel/gallery/exterior-01.webp",
-        alt: "Bad Vilbel exterior",
-        width: 800,
-        height: 533,
+        alt: "Musterhaus Bad Vilbel, Außenansicht mit dunkler Holzfassade",
+        width: 791,
+        height: 535,
         isAi: false,
       },
       {
@@ -63,9 +55,9 @@ export const locations = [
       {
         isHero: false,
         path: "/images/showhouses/bad-vilbel/gallery/interior-05.webp",
-        alt: "Master-Bad",
-        width: 968,
-        height: 648,
+        alt: "Bad",
+        width: 1600,
+        height: 1150,
         isAi: false,
       },
       {
