@@ -30,22 +30,6 @@ export const locations = [
       },
       {
         isHero: false,
-        path: "/images/showhouses/bad-vilbel/plans/plan-02.webp",
-        alt: "Erdgeschoss Grundriss",
-        width: 661,
-        height: 605,
-        isAi: false,
-      },
-      {
-        isHero: false,
-        path: "/images/showhouses/bad-vilbel/plans/plan-03.webp",
-        alt: "Site plan",
-        width: 612,
-        height: 567,
-        isAi: false,
-      },
-      {
-        isHero: false,
         path: "/images/showhouses/bad-vilbel/gallery/interior-05.webp",
         alt: "Bad",
         width: 1600,
