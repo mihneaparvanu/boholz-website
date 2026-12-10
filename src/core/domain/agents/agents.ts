@@ -42,6 +42,20 @@ export const agents = {
     phoneSecondary: null,
     role: "Fachberaterin",
   },
+  "hermann-brueck": {
+    fullName: "Hermann Brück",
+    email: "h.brueck@boholz-haus.de",
+    phoneNumber: "+49 162 1901574",
+    phoneSecondary: null,
+    role: "Beratung und Verkauf",
+  },
+  "h-juergen-zeidler": {
+    fullName: "H.-Jürgen Zeidler",
+    email: "j.zeidler@boholz-haus.de",
+    phoneNumber: "+49 171 6201202",
+    phoneSecondary: null,
+    role: "Architekt / Dipl.-Ing. (FH), Beratung und Verkauf",
+  },
   "thomas-reith": {
     fullName: "Thomas Reith",
     email: "t.reith@boholz-haus.de",
