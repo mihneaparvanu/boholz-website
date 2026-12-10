@@ -22,7 +22,7 @@ export const locations = [
     media: [
       {
         isHero: true,
-        path: "/images/showhouses/bad-vilbel/hero.webp",
+        path: "/images/showhouses/bad-vilbel/hero-01.webp",
         alt: "Musterhaus Bad Vilbel, Außenansicht mit dunkler Holzfassade",
         width: 791,
         height: 535,
@@ -94,7 +94,7 @@ export const locations = [
       },
       {
         isHero: false,
-        path: "/images/showhouses/bad-vilbel/gallery/interior-05.webp",
+        path: "/images/showhouses/bad-vilbel/gallery/interior-14.webp",
         alt: "Bad",
         width: 1600,
         height: 1150,
