@@ -12,6 +12,7 @@ import type { Place } from "@/core/domain/locations/locations.types";
 import { agents as agentRecords } from "@/core/domain/agents/agents";
 import { getMediaURL } from "@/core/media/media";
 import Image from "@/core/design/primitives/Image.vue";
+import Lightbox from "./Lightbox.astro";
 
 interface Props {
   slug: string;
@@ -27,7 +28,13 @@ if (!showhouse) {
 }
 
 const hero = showhouse.media.find((m) => m.isHero) ?? showhouse.media[0];
-const gallery = showhouse.media.filter((m) => !m.isHero).slice(0, 8);
+const gallery = showhouse.media.filter((m) => !m.isHero);
+const isPlan = (path: string): boolean => path.includes("/plans/");
+// Plans are shown whole in their own row; photos are cropped to a common frame.
+const groups = [
+  { kind: "plans", items: gallery.filter((m) => isPlan(m.path)) },
+  { kind: "gallery", items: gallery.filter((m) => !isPlan(m.path)) },
+].filter((g) => g.items.length > 0);
 
 const agents = showhouse.agents.map((slug) => agentRecords[slug]);
 const telHref = (s: string): string => `tel:${s.replace(/[^\d+]/g, "")}`;
@@ -124,20 +131,26 @@ const telHref = (s: string): string => `tel:${s.replace(/[^\d+]/g, "")}`;
         heading="Ein Blick"
         highlight="ins Haus."
       />
-      <div class="gallery">
-        {gallery.map((m) => (
-          <figure>
-            <Image
-              path={m.path}
-              alt={m.alt ?? showhouse.title}
-              width={m.width}
-              height={m.height}
-            />
-          </figure>
-        ))}
-      </div>
+      {groups.map(({ kind, items }) => (
+        <div class={kind}>
+          {items.map((m) => (
+            <figure>
+              <a href={getMediaURL(m.path)} data-zoom>
+                <Image
+                  path={m.path}
+                  alt={m.alt ?? showhouse.title}
+                  width={m.width}
+                  height={m.height}
+                />
+              </a>
+            </figure>
+          ))}
+        </div>
+      ))}
     </section>
   )}
+
+  <Lightbox />
 
   <div class="full-width">
     <CTASection
@@ -302,18 +315,53 @@ const telHref = (s: string): string => `tel:${s.replace(/[^\d+]/g, "")}`;
     }
   }
 
-  .gallery figure {
+  .plans {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-3);
+  }
+
+  @media (--from-tablet) {
+    .plans {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .gallery figure,
+  .plans figure {
     margin: 0;
-    aspect-ratio: 4 / 3;
     overflow: hidden;
     border-radius: var(--radius-md);
     background: var(--clr-surface-secondary);
   }
 
-  .gallery img {
+  .gallery figure {
+    aspect-ratio: 4 / 3;
+  }
+
+  .plans figure {
+    aspect-ratio: 1;
+    background: #fff;
+    border: 1px solid var(--clr-border-secondary);
+  }
+
+  figure a {
+    display: block;
+    height: 100%;
+    cursor: zoom-in;
+  }
+
+  figure :global(img) {
     width: 100%;
     height: 100%;
-    object-fit: cover;
     display: block;
+  }
+
+  .gallery :global(img) {
+    object-fit: cover;
+  }
+
+  .plans :global(img) {
+    object-fit: contain;
   }
 </style>
