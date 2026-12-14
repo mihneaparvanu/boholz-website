@@ -131,6 +131,22 @@ export const locations = [
       },
       {
         isHero: false,
+        path: "/images/showhouses/fellbach/plans/plan-01.webp",
+        alt: "Erdgeschoss Grundriss",
+        width: 2315,
+        height: 2533,
+        isAi: false,
+      },
+      {
+        isHero: false,
+        path: "/images/showhouses/fellbach/plans/plan-02.webp",
+        alt: "Dachgeschoss Grundriss",
+        width: 2578,
+        height: 2586,
+        isAi: false,
+      },
+      {
+        isHero: false,
         path: "/images/showhouses/fellbach/gallery/exterior-01.webp",
         alt: "Fellbach exterior",
         width: 800,
