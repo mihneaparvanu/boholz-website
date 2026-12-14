@@ -1,7 +1,7 @@
 ---
-title: "Samstag, den 05.12.2026 Werksführung bei Keitel-Haus"
+title: "Samstag, den 23.01.2027 Werksführung bei Keitel-Haus"
 excerpt: null
-publishedAt: 2026-12-05T10:00:00.000Z
+publishedAt: 2027-01-23T10:00:00.000Z
 hero:
   path: "/images/news/oktober-samstag-03-10-2026-werksfuehrung-bei-keitel-haus/cover.webp"
   alt: "Werksführung bei Keitel-Haus"
