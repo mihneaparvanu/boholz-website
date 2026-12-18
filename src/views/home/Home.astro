@@ -63,7 +63,9 @@ const houseCards = houseModels.map((m) => toHouseModelCard(m));
 // Client (2026-06): bring back the wood-cladding house render for the hero,
 // same mountain/lake background. Reverts from the white-house video back to the
 // static `hero.webp` image (the prior render).
-const heroImage = getMediaURL("/images/brand/hero.webp");
+const heroImage = getMediaURL(
+  "/images/models/bungalow/28-141/gallery/bungalow-28-141-gallery-exterior-2026.webp",
+);
 const imageBandImage = getMediaURL(content.featureVisual.imageFallbackPath);
 const sustainabilityImage = getMediaURL(content.featureBody.imageFallbackPath);
 ---
@@ -79,7 +81,6 @@ const sustainabilityImage = getMediaURL(content.featureBody.imageFallbackPath);
       imageAlt={content.hero.imageAlt}
       align="left"
       context="home"
-      aiNotice
     >
       <Fragment slot="actions" class="actions">
         <Button variant="secondary" size="lg" href={content.hero.secondaryCta.href}>
