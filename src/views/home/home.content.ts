@@ -123,9 +123,8 @@ export const overviewContent: LandingPageContent = {
     highlight: heroVariants[heroVariant].highlight,
     lede: heroVariants[heroVariant].lede,
     imageAlt:
-      "Bungalow 28-141 in Holzbauweise von BoHolz-Haus — Außenansicht",
-    imageFallbackPath:
-      "/images/models/bungalow/28-141/gallery/bungalow-28-141-gallery-exterior-2026.webp",
+      "Stadtvilla in Holzbauweise von BoHolz-Haus — moderne Architektur mit klaren Linien",
+    imageFallbackPath: "/images/brand/hero.webp",
     primaryCta: { label: "Persönliches Angebot anfragen", href: "/kontakt" },
     secondaryCta: { label: "Infopaket anfordern", href: "/katalog" },
   },
