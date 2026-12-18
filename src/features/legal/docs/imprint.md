@@ -17,12 +17,12 @@ E-Mail: info@boholz-haus.de
 ## Handelsregister
 
 Registergericht: Amtsgericht Schweinfurt\
-Registernummer: HRB 10618
+Registernummer: HRB 9339
 
 ## Umsatzsteuer-ID
 
 Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:\
-DE 283 854 274
+DE 365 866 260
 
 ## Geschäftsführer
 
